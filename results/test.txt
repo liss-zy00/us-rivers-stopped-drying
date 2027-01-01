@@ -1,0 +1,21 @@
+gauges with 7 or more new years: {'both': 273, 'stopped': 86, 'started': 46}
+
+stopped: 86 gauges. Years with zero: 0.261 (1970-94), 0.000 (1995-2015), 0.023 (2016-25). No zero at all in 2016-25: 75
+  ratio: 0.089 [0.030; 0.161]
+  ratio of the "both" group: 0.965 [0.891; 1.040]
+  ratio / ratio: 0.092 [0.033; 0.160]
+
+started: 46 gauges. Years with zero: 0.000 (1970-94), 0.267 (1995-2015), 0.225 (2016-25). No zero at all in 2016-25: 15
+  ratio: 0.843 [0.626; 1.064]
+  ratio of the "both" group: 0.972 [0.921; 1.021]
+  ratio / ratio: 0.867 [0.651; 1.093]
+
+Same share of zero years in 1970-94 (stopped and both):
+  0.1-0.2 stopped: 36 gauges, 0.143 -> 0.019; no zero at all 0.89
+  0.1-0.2 both: 30 gauges, 0.136 -> 0.217; no zero at all 0.30
+  0.2-0.4 stopped: 35 gauges, 0.265 -> 0.011; no zero at all 0.94
+  0.2-0.4 both: 45 gauges, 0.283 -> 0.304; no zero at all 0.31
+  0.4-1.01 stopped: 15 gauges, 0.537 -> 0.060; no zero at all 0.67
+  0.4-1.01 both: 173 gauges, 0.790 -> 0.714; no zero at all 0.05
+
+stopped: lowest typical yearly minimum (ft3/s) 0.14 ; median 6.6975

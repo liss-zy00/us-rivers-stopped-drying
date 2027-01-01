@@ -1,0 +1,10 @@
+world: started 85, stopped 125; share of calendar shifts with a difference as large: 0.80
+US: started 47, stopped 93; share of calendar shifts with a difference as large: 0.15
+CA: started 0, stopped 10; share of calendar shifts with a difference as large: 0.11
+ZA: started 0, stopped 8; share of calendar shifts with a difference as large: 0.70
+ES: started 0, stopped 4; share of calendar shifts with a difference as large: 0.54
+AU: started 14, stopped 3; share of calendar shifts with a difference as large: 0.22
+BR: started 14, stopped 2; share of calendar shifts with a difference as large: 0.13
+GB: started 0, stopped 0; share of calendar shifts with a difference as large: 1.00
+FR: started 1, stopped 2; share of calendar shifts with a difference as large: 0.61
+DE: started 0, stopped 0; share of calendar shifts with a difference as large: 1.00

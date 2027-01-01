@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "US rivers that stopped running dry: did the water stay?"
+message: "If you use this work, please cite this repository and the data sources listed in the README."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/us-rivers-stopped-drying"
+license: MIT
+date-released: 2027-01-01

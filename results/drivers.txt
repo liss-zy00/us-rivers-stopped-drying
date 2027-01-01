@@ -1,0 +1,17 @@
+Share of gauges (%)
+group                                     both  started  stopped n
+north of 43 N                             11.0      2.0     33.0  
+dams that hold 50,000 m3 per km2 or more  21.0     31.0     38.0  
+large wastewater plant upstream           17.0     36.0     39.0  
+urban land 20 % or more                   10.0     22.0     13.0  
+rain up 5 % or more                       24.0     18.0     33.0  
+{'both': 798, 'stopped': 90, 'started': 45}
+
+Odds of "stopped" against "both", all together (95 % range, 2-degree cells drawn again)
+  north of 43 N: x5.39 [2.59; 11.02]
+  dams that hold 50,000 m3 per km2 or more: x2.37 [1.26; 4.27]
+  large wastewater plant upstream: x2.36 [1.29; 4.36]
+  urban land 20 % or more: x2.63 [0.92; 6.80]
+  rain, each +5 %: x1.30 [0.99; 1.71]
+  basin 10 times larger: x1.22 [0.82; 1.90]
+  zeros in 20 % more of the years before: x0.47 [0.38; 0.53]
