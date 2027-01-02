@@ -46,6 +46,8 @@ The rule was written before the download: the fall had to be at least twice as s
 
 **If you use these rivers to show that rivers are recovering, check for dams and wastewater first.**
 
+**6. The dates do not point to dams as the cause.** Added on 2 January 2027. If a dam ended the dry years, it should have been finished shortly before the last one. We looked at 113 gauges, from any decade since 1950, that used to run dry often and then did not for at least 12 years. In 50 of them the largest dam upstream can hold more than 10 % of a year's flow. That dam was finished between six years before and one year after the last dry year in 10 of the 50 (20 %). Shuffling the dates between rivers gives 14 %, and a gap that size comes up by chance 12 % of the time. The rule was written before seeing the dates. With only 50 rivers, a modest effect could be missed. The dam counts we built match the ones in GAGES-II (correlation 0.999).
+
 ### What did not come out clean
 
 - **Eleven rivers ran dry again:** six of them in one year only, three in 2 of 10 years, the North Fork Kaukonahua in Hawaii in 3, and Cucamonga Creek in 5.
@@ -69,6 +71,7 @@ The rule was written before the download: the fall had to be at least twice as s
 | The gauges: place, group, dry years, flow | [`results/gauges.csv`](results/gauges.csv) |
 | The test | [`results/test.txt`](results/test.txt) |
 | Dams, wastewater, rain | [`results/drivers.txt`](results/drivers.txt) |
+| Dates of dams against the last dry year | [`results/dam_years.txt`](results/dam_years.txt) |
 | How much could be chance, by country | [`results/chance_shared.txt`](results/chance_shared.txt) |
 
 ## Reproduce
@@ -95,7 +98,7 @@ python code/second_check.py
 ## Limits
 
 - Independent work, not peer reviewed.
-- **We did not test the cause.** GAGES-II describes dams, wastewater and land up to about 2009, and rain up to 2009.
+- **The cause is still open.** The dates of dams gave no proof (finding 6), and we had no dates for wastewater plants. GAGES-II describes dams, wastewater and land up to about 2009, and rain up to 2009.
 - The 93 were picked for 21 years without a dry day, so they are the clearest cases, not a sample of all rivers.
 - One dry day is enough to mark a year, and 5 litres per second is not a dry bed. A zero can also come from ice, from a gate that was closed, or from the instrument.
 - We used the daily means that the USGS gives on request. 22 of the 440 gauges have no good year of flow data in 2016-2025, and 13 more have fewer than 7.
